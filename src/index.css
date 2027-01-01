@@ -54,6 +54,15 @@ body {
   margin: 0;
 }
 
+.profile {
+  margin: auto;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--code-bg);
+  box-shadow: var(--shadow);
+}
+
 #root {
   width: 1126px;
   max-width: 100%;
