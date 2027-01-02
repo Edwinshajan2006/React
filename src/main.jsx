@@ -1,10 +1,30 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { createRoot } from "react-dom/client";
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
+const myElement = ( 
+  <table>
+    <tbody>
+      <tr>
+        <th>
+          Name 
+        </th>
+      </tr>
+      <tr>
+        <td>
+          John
+        </td>
+      </tr>
+      <tr>
+        <td>
+          Raju
+        </td>
+      </tr>
+    </tbody>
+  </table>
+);
+
+createRoot(document.getElementById('sandy')).render(
+<p>Welcome to presentation.... </p>
 )
+createRoot(document.getElementById('root')).render(
+  myElement
+);
